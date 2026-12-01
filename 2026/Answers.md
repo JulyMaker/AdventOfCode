@@ -1,0 +1,48 @@
+# AdventOfCode2026Solutions
+Day 01<br>
+Your puzzle answer was 261880080.<br>
+Your puzzle answer was 80366627.
+
+Day 02<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 03<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 04<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 05<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 06<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 07<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 08<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 09<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 10<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 11<br>
+Your puzzle answer was.<br>
+Your puzzle answer was..
+
+Day 12<br>
+Your puzzle answer was.<br>
+24 stars.
