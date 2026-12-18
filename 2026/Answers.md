@@ -4,8 +4,8 @@ Your puzzle answer was 261880080.<br>
 Your puzzle answer was 80366627.
 
 Day 02<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 3559.<br>
+Your puzzle answer was 5833.
 
 Day 03<br>
 Your puzzle answer was.<br>
