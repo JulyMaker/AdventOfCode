@@ -8,8 +8,8 @@ Your puzzle answer was 3559.<br>
 Your puzzle answer was 5833.
 
 Day 03<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 364.<br>
+Your puzzle answer was 1594.
 
 Day 04<br>
 Your puzzle answer was.<br>
