@@ -12,8 +12,8 @@ Your puzzle answer was 364.<br>
 Your puzzle answer was 1594.
 
 Day 04<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 8073.<br>
+Your puzzle answer was 1861.
 
 Day 05<br>
 Your puzzle answer was.<br>
