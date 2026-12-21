@@ -20,8 +20,8 @@ Your puzzle answer was 17847.<br>
 Your puzzle answer was 44938430.
 
 Day 06<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 215.<br>
+Your puzzle answer was 37,52.
 
 Day 07<br>
 Your puzzle answer was.<br>
