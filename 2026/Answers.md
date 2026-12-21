@@ -16,8 +16,8 @@ Your puzzle answer was 8073.<br>
 Your puzzle answer was 1861.
 
 Day 05<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 17847.<br>
+Your puzzle answer was 44938430.
 
 Day 06<br>
 Your puzzle answer was.<br>
