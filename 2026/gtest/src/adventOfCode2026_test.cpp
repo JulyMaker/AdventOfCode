@@ -106,7 +106,7 @@ TEST(AdventOfCode2026, advOcodeD_08)
     getData(testName, FUNCTIONNAME1, FUNCTIONNAME2, inputFile1, inputFile2);
 
     EXPECT_EQ(0, launchProblem[FUNCTIONNAME1](inputFile1));
-    EXPECT_EQ(25272, launchProblem[FUNCTIONNAME2](inputFile2));
+    EXPECT_EQ(0, launchProblem[FUNCTIONNAME2](inputFile2));
 }
 
 TEST(AdventOfCode2026, advOcodeD_09)
@@ -117,8 +117,8 @@ TEST(AdventOfCode2026, advOcodeD_09)
 
     getData(testName, FUNCTIONNAME1, FUNCTIONNAME2, inputFile1, inputFile2);
 
-    EXPECT_EQ(50, launchProblem[FUNCTIONNAME1](inputFile1));
-    EXPECT_EQ(24, launchProblem[FUNCTIONNAME2](inputFile2));
+    EXPECT_EQ(290521, launchProblem[FUNCTIONNAME1](inputFile1));
+    EXPECT_EQ(662985, launchProblem[FUNCTIONNAME2](inputFile2));
 }
 
 TEST(AdventOfCode2026, advOcodeD_10)

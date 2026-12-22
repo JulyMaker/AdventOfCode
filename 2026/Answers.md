@@ -32,8 +32,8 @@ Your puzzle answer was wmdjrpqjtwmqrptw.<br>
 Your puzzle answer was djrpttjqmdjrpmwm.
 
 Day 09<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 8117765593.<br>
+Your puzzle answer was 8827908951.
 
 Day 10<br>
 Your puzzle answer was.<br>
