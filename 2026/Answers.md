@@ -28,8 +28,8 @@ Your puzzle answer was 17517,15487.<br>
 Your puzzle answer was 15699,13150.
 
 Day 08<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was wmdjrpqjtwmqrptw.<br>
+Your puzzle answer was djrpttjqmdjrpmwm.
 
 Day 09<br>
 Your puzzle answer was.<br>
