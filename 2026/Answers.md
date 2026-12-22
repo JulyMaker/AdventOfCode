@@ -24,8 +24,8 @@ Your puzzle answer was 215.<br>
 Your puzzle answer was 37,52.
 
 Day 07<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 17517,15487.<br>
+Your puzzle answer was 15699,13150.
 
 Day 08<br>
 Your puzzle answer was.<br>
