@@ -30,6 +30,21 @@ std::vector<std::string> parseInput(std::ifstream& input, const char c)
     return output;
 }
 
+std::vector<std::string> parseInputEmptyLines(std::ifstream& input, const char c)
+{
+    std::vector<std::string> output;
+    std::string line;
+
+    while (!input.eof())
+    {
+        std::getline(input, line, c);
+        output.push_back(line);
+    }
+    input.close();
+
+    return output;
+}
+
 std::vector<std::vector<char>> parseInputChars(std::ifstream& input)
 {
     std::string line;

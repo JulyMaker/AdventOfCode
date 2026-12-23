@@ -6,6 +6,7 @@
 /* Parser input methods */
 std::string parseLine(std::ifstream& input);
 std::vector<std::string> parseInput(std::ifstream& input, const char c);
+std::vector<std::string> parseInputEmptyLines(std::ifstream& input, const char c);
 std::vector<std::vector<char>> parseInputChars(std::ifstream& input);
 std::vector<int> parseInputInt(std::ifstream& input, const char c);
 std::vector<int> parseCharToChar(std::ifstream& input);

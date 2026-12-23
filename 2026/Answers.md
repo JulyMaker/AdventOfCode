@@ -36,8 +36,8 @@ Your puzzle answer was 8117765593.<br>
 Your puzzle answer was 8827908951.
 
 Day 10<br>
-Your puzzle answer was.<br>
-Your puzzle answer was..
+Your puzzle answer was 41844940800.<br>
+Your puzzle answer was 837496800.
 
 Day 11<br>
 Your puzzle answer was.<br>
